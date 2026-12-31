@@ -15,27 +15,29 @@ I have written code for 13 years, in three fields: science, solar energy and the
       <br><sub>Next.js, PostgreSQL, AI SDK, Playwright</sub>
     </td>
     <td width="50%" valign="top">
+      <a href="https://masrexach.com/en/"><img src="pictures/masrexach.webp" alt="The home page of the painter's website, with his painting of the Albufera"></a>
+      <br><b><a href="https://masrexach.com/en/">Majorcan painter's website</a></b>
+      <br>The official website of Antoni Mas Rexach, in Spanish, Catalan and English. I rebuilt it in 2026, and I still run it. <a href="https://github.com/mtmarctoni/masrexach">The code is public too</a>.
+      <br><sub>Astro, Tailwind CSS, Cloudflare Workers, Vitest</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://perebarcelopsicologo.com"><img src="pictures/perebarcelopsicologo.webp" alt="The home page of the psychologist's website on a computer and on a phone"></a>
       <br><b><a href="https://perebarcelopsicologo.com">Sports psychologist's website</a></b>
       <br>In Spanish and Catalan. I built it in 2025, and I still run it. <a href="https://github.com/mtmarctoni/perebarcelopsicologo">The code is public too</a>.
       <br><sub>Next.js, Tailwind CSS, next-intl, Playwright</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/mtmarctoni/futmondobot"><img src="pictures/futmondobot.webp" alt="A list of changes for the football team, with the points that each change gains"></a>
       <br><b><a href="https://github.com/mtmarctoni/futmondobot">Fantasy football assistant</a></b>
       <br>It estimates the points of every player and sets my team before each deadline. Before it spends any of my budget, it asks me on Telegram.
       <br><sub>Next.js, PostgreSQL, Telegram, Vitest</sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/mtmarctoni/webscrapingboib"><img src="pictures/webscrapingboib.webp" alt="A page of the official bulletin, and the email with the documents that matter"></a>
-      <br><b><a href="https://github.com/mtmarctoni/webscrapingboib">Official bulletin reader</a></b>
-      <br>It checks every document in the official bulletin of the Balearic Islands, and emails only the ones that matter.
-      <br><sub>Node.js, TypeScript, Cheerio, Vitest</sub>
-    </td>
   </tr>
 </table>
+
+An older tool of mine reads [the official bulletin of the Balearic Islands](https://github.com/mtmarctoni/webscrapingboib). It checks every document and emails only the ones that matter.
 
 I also built the AI agents that check my code before a person reads it. Several reviewers look at the same change with different information, and a last one tries to prove every finding wrong. That repository is private.
 
