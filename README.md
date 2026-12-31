@@ -4,7 +4,7 @@ Full-stack engineer at [MVST](https://www.mvst.co/), physicist by training. I li
 
 I have written code for 13 years, in three fields: science, solar energy and the web. Today I run a multilingual Next.js website for an international intellectual-property services firm: its performance, its accessibility and the production side. I measure before I claim. That is the physicist in me.
 
-## Built by me, and in use
+## Built by me
 
 <table>
   <tr>
